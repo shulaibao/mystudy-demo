@@ -1,0 +1,10 @@
+{
+  "name": "beidoushang-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Figma to webpage static site",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o /index.html",
+    "dev": "npm run start"
+  }
+}
